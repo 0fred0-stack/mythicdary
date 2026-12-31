@@ -7,11 +7,28 @@
 <meta name="robots" content="noindex">
 <title>The World of Mythicdary Animals</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-D4pHJIyD.js"></script>
+<style>html,body{background:#1c2416;height:100%;margin:0}#boot{z-index:60;color:#f6ecd2;text-align:center;-webkit-user-select:none;user-select:none;background:#1c2416;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding:20px;font-family:Segoe Print,Comic Sans MS,Trebuchet MS,cursive;transition:opacity .35s,visibility;display:flex;position:fixed;inset:0}#boot.done{opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}#boot h1{color:#fff8e6;text-shadow:0 3px #3a2414,0 0 14px #000000b3;margin:0;font-size:30px;line-height:1.05}#boot h1 span{color:#ffe27a;font-size:54px}#boot .bar{background:#f6ecd226;border-radius:6px;width:min(360px,70vw);height:12px;overflow:hidden}#boot .bar i{border-radius:inherit;background:#ffe27a;width:3%;height:100%;transition:width .3s;display:block}#boot p{margin:0;font-size:22px}#boot button{font:inherit;color:#3a2414;cursor:pointer;background:#ffe27a;border:0;border-radius:10px;margin:14px auto 0;padding:6px 20px;font-size:18px;display:block}</style>
+  <script type="module" crossorigin src="./assets/index-Du8aYgxv.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-D8qobdoh.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CYvFygmm.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BgIf9K8j.css">
 </head>
 <body>
-<div id="app"></div>
+<div id="app"></div>
+<div id="boot"><h1>The World of<br><span>Mythicdary Animals</span></h1><div class="bar"><i></i></div><p>Loading…</p></div>
+<script>
+  // If the game's code can't be fetched (no internet) or won't start, the loading screen says so, with a button to
+  // try again, instead of loading for ever. Once the game has started (window.__myth), src/main.js looks after that.
+  addEventListener('error', function (e) {
+    var boot = document.getElementById('boot'), t = e.target;
+    if (window.__myth || !boot || boot.querySelector('button')) return;
+    var file = t && t !== window;
+    if (file && t.tagName !== 'SCRIPT' && t.tagName !== 'LINK') return;
+    var p = boot.querySelector('p'), again = document.createElement('button');
+    p.textContent = file ? 'The game couldn\u2019t load. Is the internet on?' : 'Something went wrong: ' + e.message;
+    again.textContent = 'Try again';
+    again.onclick = function () { location.reload(); };
+    p.appendChild(again);
+  }, true);
+</script>
 </body>
 </html>
