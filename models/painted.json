@@ -1,0 +1,27 @@
+{
+ "_readme": "What the game uses instead of its code-built models: made by the Mythicdary tools in Blender (npm run blender, see docs/Blender-Guide.md). Characters by key, then props, scenery and ground. Remove an entry to go back to the code-built version.",
+ "sproutling": "sproutling.glb",
+ "props": {
+  "tent": "props/tent.glb",
+  "lodge": "props/lodge.glb",
+  "hut": "props/hut.glb"
+ },
+ "juniper": "juniper.glb",
+ "mayor-a-green": "mayor-a-green.glb",
+ "mayor-a-red": "mayor-a-green.glb",
+ "mayor-a-blue": "mayor-a-green.glb",
+ "mayor-a-yellow": "mayor-a-green.glb",
+ "mayor-a-purple": "mayor-a-green.glb",
+ "mayor-a-orange": "mayor-a-green.glb",
+ "folk-1": "folk-1.glb",
+ "folk-2": "folk-2.glb",
+ "folk-3": "folk-3.glb",
+ "folk-4": "folk-4.glb",
+ "folk-5": "folk-5.glb",
+ "folk-6": "folk-6.glb",
+ "bramble": "bramble.glb",
+ "thornback": "thornback.glb",
+ "treeloper": "treeloper.glb",
+ "mossheart": "mossheart.glb",
+ "burrowbun": "burrowbun.glb"
+}
